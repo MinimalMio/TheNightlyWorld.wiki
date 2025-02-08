@@ -1,7 +1,7 @@
 # Plains Box(地表神龛)
 
-Plains Box is a structure, will generate at Plains with 1.10%.  
-地表神龛是一个结构，以 1.10% 的概率在地表生成。  
+Plains Box is a structure, will generate at Plains with 0.44%.  
+地表神龛是一个结构，以 0.44% 的概率在地表生成。  
 
 In Plains Box you will get Iron Ingots and Rags.  
 在地表神龛里，你会固定得到铁锭和破布。  
